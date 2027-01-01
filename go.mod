@@ -8,7 +8,7 @@ require (
 	github.com/creasty/defaults v1.8.0
 	github.com/google/go-querystring v1.2.0 // indirect
 	github.com/jessevdk/go-flags v1.6.1
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 )
 
 require (
@@ -19,7 +19,7 @@ require (
 )
 
 require (
-	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 )
 
